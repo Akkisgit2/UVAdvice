@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="fill_parent" android:layout_height="wrap_content">
+
+	<RelativeLayout
+		android:orientation="vertical" android:layout_width="fill_parent"
+		android:layout_height="fill_parent"
+		android:background="@drawable/uv_advice1_background">
+		<EditText
+			android:id="@+id/zipcode"
+			style="@style/zipcode"
+			android:layout_width="183dp"
+			android:layout_height="40dp"
+			android:layout_alignParentStart="true"
+			android:layout_marginStart="79dp"
+			android:layout_marginTop="190dp"
+			android:background="@drawable/edit_text_style"
+			android:foregroundTint="#AE7070"
+			android:singleLine="false" />
+
+		<Button
+			android:id="@+id/uv_advice_button"
+			android:layout_width="30dp"
+			android:layout_height="30dp"
+			android:layout_below="@id/zipcode"
+			android:layout_alignParentStart="true"
+			android:layout_marginStart="270dp"
+			android:layout_marginTop="-34dp"
+			android:background="@drawable/search_icon"
+			/>
+
+		<TextView
+			android:id="@+id/enter_zip_text"
+			android:layout_width="183dp"
+			android:layout_height="40dp"
+			android:layout_alignParentStart="true"
+			android:layout_marginStart="90dp"
+			android:layout_marginTop="235dp"
+			android:text="@string/enter_zip_text"
+			android:textColor="@color/yellow_shade1"
+			android:textSize="18dp"
+			android:textStyle="bold"
+			android:foregroundTint="#AE7070"
+			/>
+		<Button
+			android:id="@+id/uv_advice_button_gps"
+			android:layout_width="268dp"
+			android:layout_height="46dp"
+			android:layout_below="@id/uv_advice_button"
+			android:layout_alignParentStart="true"
+			android:layout_marginStart="60dp"
+			android:layout_marginTop="100dp"
+			android:text="@string/uv_advice_gps" />
+
+	</RelativeLayout>
+</ScrollView>
